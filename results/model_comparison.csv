@@ -1,0 +1,3 @@
+model,auc,gini,ks,brier
+WoE scorecard,0.755,0.510,0.375,0.141
+Gradient boosting,0.780,0.560,0.420,0.135
