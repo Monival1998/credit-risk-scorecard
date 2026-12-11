@@ -1,0 +1,5 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+xlrd>=2.0.1
